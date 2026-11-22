@@ -27,13 +27,10 @@ import yaml
 #-----------------#
 
 from cds_tools import download_data
-from filewise.file_operations.ops_handler import (
-    find_files,
-    make_directories,
-    move_files
-)
+from filewise.file_operations.ops_handler import make_directories, move_files
+from filewise.file_operations.path_utils import find_files
+from climarraykit.conversions import grib2nc
 from climarraykit.file_utils import scan_ncfiles
-from climarraykit.xarray_obj_handler import grib2nc
 from pygenutils.strings.string_handler import find_substring_index
 from pygenutils.time_handling.program_snippet_exec_timers import program_exec_timer
 

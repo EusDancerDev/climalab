@@ -13,7 +13,8 @@ from paramlib.global_parameters import (
     TIME_FREQUENCIES_BRIEF,
     TIME_FREQUENCIES_ABBREVIATED
 )
-from pygenutils.arrays_and_lists.data_manipulation import flatten_to_string, flatten_list
+from pygenutils.arrays_and_lists.conversions import flatten_to_string
+from pygenutils.arrays_and_lists.data_manipulation import flatten_list
 from pygenutils.operative_systems.os_operations import exit_info, run_system_command
 from pygenutils.strings.text_formatters import format_string
 from pygenutils.strings.string_handler import (

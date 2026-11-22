@@ -3,7 +3,7 @@
 
 # climalab/__init__.py
 
-__version__ = "6.0.3"
+__version__ = "6.0.5"
 
 # Define what should be available when using 'from climalab import *'
 __all__ = [

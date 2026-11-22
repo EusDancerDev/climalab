@@ -64,13 +64,13 @@ VALUE_DECIMAL_PLACES = 5
 # Program progression #
 #---------------------#
 
-# Initialise stopwatch #
-program_exec_timer("start")
+def main():
+    program_exec_timer("start")
+    extract_latlon_bounds(DELTA_DECIMAL_PLACES, VALUE_DECIMAL_PLACES)
+    extract_time_bounds()
+    extract_time_formats()
+    program_exec_timer("stop")
 
-# Extract every netCDF file's basic information present in this project #
-extract_latlon_bounds(DELTA_DECIMAL_PLACES, VALUE_DECIMAL_PLACES)
-extract_time_bounds()
-extract_time_formats()
 
-# Stop the stopwatch and calculate full program execution time #
-program_exec_timer("stop")
+if __name__ == "__main__":
+    main()

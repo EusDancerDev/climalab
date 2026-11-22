@@ -4,6 +4,32 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [6.0.5] - 2026-11-22
+
+### Changed (6.0.5)
+
+#### **Installation** (changing; 6.0.5)
+
+- **Install docs:** document a normal `pip install` of the local checkout. The instructions no longer use an editable install.
+- **Version:** release **6.0.5** recorded in **`pyproject.toml`**, **`climalab/__init__.py`**, and **`recipe/meta.yaml`**.
+
+---
+
+## [6.0.4] - 2026-11-22
+
+### Fixed (6.0.4)
+
+#### **Imports** (fixing; 6.0.4)
+
+- **`netcdf_tools.cdo_tools`:** import **`flatten_to_string`** from **`pygenutils.arrays_and_lists.conversions`**.
+- **`netcdf_tools.nco_tools`:** import **`add_to_path`** from **`pygenutils.strings.string_handler`**.
+- **Download scripts:** import **`find_files`** from **`filewise.file_operations.path_utils`**, and **`grib2nc`** from **`climarraykit.conversions`**.
+- **`detect_faulty`** and **`extract_basics`:** run the scan from **`main()`** so importing the module does not walk a personal path.
+- **`supplementary_tools` examples:** import **`auxiliary_functions`** from this package, and run the example only from **`main()`**.
+- **Version:** release **6.0.4** recorded in **`pyproject.toml`**, **`climalab/__init__.py`**, and **`recipe/meta.yaml`**.
+
+---
+
 ## [6.0.3] - 2026-04-02
 
 ### Fixed (6.0.3)

@@ -55,11 +55,11 @@ PATH_OBJ = "/media/jonander/My_Basic/Dokumentuak"
 # Program progression #
 #---------------------#
 
-# Initialise stopwatch #
-program_exec_timer('start')
+def main():
+    program_exec_timer('start')
+    scan_ncfiles(PATH_OBJ)
+    program_exec_timer('stop')
 
-# Run program #
-scan_ncfiles(PATH_OBJ)
 
-# Stop the stopwatch and calculate full program execution time #
-program_exec_timer('stop')
+if __name__ == "__main__":
+    main()

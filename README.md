@@ -66,11 +66,9 @@ cd climalab
 # Install all dependencies including Git packages
 pip install -r requirements.txt
 
-# Install in editable mode
-pip install -e .
+# Install the local checkout
+pip install .
 ```
-
-**Note**: The `-e` flag installs the package in "editable" mode, meaning changes to the source code are immediately reflected without reinstalling.
 
 This will install all dependencies, including the required `filewise`, `pygenutils`, and `paramlib` packages directly from their GitHub repositories.
 
@@ -84,11 +82,11 @@ git clone https://github.com/EusDancerDev/climalab.git
 cd climalab
 
 # Install with development dependencies (includes latest Git versions)
-pip install -e .[dev]
+pip install .[dev]
 
 # Alternative: Use requirements-dev.txt for explicit Git dependencies
 pip install -r requirements-dev.txt
-pip install -e .
+pip install .
 ```
 
 This approach gives you the latest development versions of all interdependent packages for testing and development.
@@ -98,7 +96,7 @@ This approach gives you the latest development versions of all interdependent pa
 If you encounter import errors after cloning:
 
 1. **For regular users**: Run `pip install climalab` (all dependencies included)
-2. **For developers**: Run `pip install -e .[dev]` to include development dependencies
+2. **For developers**: Run `pip install .[dev]` to include development dependencies
 3. **Verify Python environment**: Make sure you're using a compatible Python version (3.10+)
 
 ### Verify Installation
@@ -120,7 +118,7 @@ try:
 except ImportError as e:
     print(f"❌ Import error: {e}")
     print("💡 For regular users: pip install climalab")
-    print("💡 For developers: pip install -e .[dev]")
+    print("💡 For developers: pip install .[dev]")
 ```
 
 ### Implementation Notes
@@ -131,7 +129,7 @@ This project implements a **dual-approach dependency management** system:
 - **Development Dependencies**: Git-based dependencies for latest development versions
 - **Installation Methods**:
   - **Regular users**: Simple `pip install climalab` with all dependencies included
-  - **Developers**: `pip install -e .[dev]` for latest Git versions and development tools
+  - **Developers**: `pip install .[dev]` for latest Git versions and development tools
 - **PyPI Compatibility**: All packages can be published without Git dependency issues
 - **Development Flexibility**: Contributors get access to latest versions for testing and development
 

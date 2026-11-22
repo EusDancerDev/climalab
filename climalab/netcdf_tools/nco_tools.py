@@ -5,7 +5,8 @@
 # Import project modules #
 #------------------------#
 
-from filewise.file_operations.ops_handler import add_to_path, rename_objects
+from filewise.file_operations.ops_handler import rename_objects
+from pygenutils.strings.string_handler import add_to_path
 from paramlib.global_parameters import BASIC_ARITHMETIC_OPERATORS
 from pygenutils.operative_systems.os_operations import run_system_command, exit_info
 from pygenutils.strings.text_formatters import format_string, print_format_string
