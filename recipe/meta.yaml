@@ -16,7 +16,7 @@ requirements:
   host:
     - python >=3.10
     - pip
-    - setuptools >=68.0
+    - setuptools >=77
     - wheel
   run:
     - python >=3.10
@@ -41,6 +41,7 @@ test:
 about:
   home: https://github.com/EusDancerDev/climalab
   license: MIT
+  license_family: MIT
   license_file: LICENSE
   summary: Climate and meteorology analysis with xarray, NetCDF, mapping, and CDS-style data access
   description: |
