@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "climalab"
-version = "6.0.5"
+version = "6.0.6"
 license = "MIT"
 license-files = ["LICENSE"]
 description = "A Python toolkit for climate data processing and analysis"
