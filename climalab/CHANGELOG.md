@@ -15,6 +15,11 @@ All notable changes to this project will be documented in this file.
 - **`recipe/post-link.sh`:** the script is executable.
 - **Version:** release **6.0.6** recorded in **`pyproject.toml`**, **`climalab/__init__.py`**, and **`recipe/meta.yaml`**.
 
+#### **Conda build 1** (changing; 6.0.6)
+
+- **`recipe/meta.yaml`:** build number **1**. **`climarraykit`**, **`filewise`**, **`pygenutils`**, and **`paramlib`** are conda run dependencies. **`pip`** is no longer a run dependency.
+- **`recipe/post-link.sh`:** removed.
+
 ---
 
 ## [6.0.5] - 2026-11-22
