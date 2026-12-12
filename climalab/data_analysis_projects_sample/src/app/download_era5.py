@@ -184,7 +184,7 @@ def return_file_extension(config: dict[str, Any]) -> str:
     extension_idx = find_substring_index(config['available_formats'], config['file_format'])
     
     if extension_idx == -1:
-        raise ValueError(f"Unsupported file format. Choose from '{config['available_formats']}'.")
+        raise ValueError(f"Unsupported file format. Choose from {config['available_formats']!r}.")
     else:
         extension = config['available_extensions'][extension_idx]
         return extension

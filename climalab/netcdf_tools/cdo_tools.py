@@ -90,7 +90,7 @@ def _get_varname_in_filename(
         if var_pos != -1:
             return varlist_std[var_pos]
         else:
-            raise ValueError(f"Variable '{var_file}' in '{file}' not found in original list {varlist_orig}.")
+            raise ValueError(f"Variable {var_file!r} in {file!r} not found in original list {varlist_orig}.")
     return var_file
 
 
@@ -965,7 +965,7 @@ def cdo_rename(
         var_file = get_file_variables(file)
         var_std = _get_varname_in_filename(file, True, varlist_orig, varlist_std)
         
-        print(f"Renaming variable '{var_file}' to '{var_std}' in file {i}/{len(file_list)}...")
+        print(f"Renaming variable {var_file!r} to {var_std!r} in file {i}/{len(file_list)}...")
         
         temp_file = add_to_path(file)
         cmd = f"cdo chname,{var_file},{var_std} '{file}' '{temp_file}'"

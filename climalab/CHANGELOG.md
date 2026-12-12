@@ -4,6 +4,22 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [6.0.7] - 2026-12-12
+
+### Changed (6.0.7)
+
+#### **Messages** (changing; 6.0.7)
+
+- Exception and print text that wrapped one interpolated value in quotes now uses `{value!r}`. A plain string prints the same text, and quotes inside the value are escaped. A non-string is shown with `repr`.
+- **`cdo_tools`:** the missing-variable error, and the print that reports a variable rename. The `cdo` command strings are unchanged. Those quotes are shell syntax.
+- **`download_era5`, `download_era5_land`, and `download_eobs`:** the unsupported file-format error now shows the allowed formats with `repr`.
+
+#### **Release** (changing; 6.0.7)
+
+- **Version:** release **6.0.7** recorded in **`pyproject.toml`**, **`climalab/__init__.py`**, and **`recipe/meta.yaml`**. The conda build number is **0**.
+
+---
+
 ## [6.0.6] - 2026-12-02
 
 ### Changed (6.0.6)
