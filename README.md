@@ -314,7 +314,7 @@ For any questions or suggestions, please open an issue on GitHub or contact the 
 
 ## Version
 
-Current version: 6.0.3
+Current version: 6.0.8
 
 For detailed changelog, see CHANGELOG.md.
 For versioning information, see VERSIONING.md.

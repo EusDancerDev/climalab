@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [6.0.8] - 2026-12-13
+
+### Changed (6.0.8)
+
+#### **Documentation** (changing; 6.0.8)
+
+- **`README.md`:** state release **6.0.8**. The file still showed **6.0.3**.
+
+#### **Release** (changing; 6.0.8)
+
+- **Version:** release **6.0.8** recorded in **`pyproject.toml`**, **`climalab/__init__.py`**, **`recipe/meta.yaml`**, and **`README.md`**. The conda build number is **0**.
+
+---
+
 ## [6.0.7] - 2026-12-12
 
 ### Changed (6.0.7)
